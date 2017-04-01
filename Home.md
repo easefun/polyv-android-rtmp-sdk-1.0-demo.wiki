@@ -1,1 +1,7 @@
-Welcome to the polyv-android-rtmp-sdk-1.0-demo wiki!
+
+欢迎
+===
+##### 欢迎来到polyv-android-rtmp-sdk-1.0-demo的Wiki。
+##### 文档内容中的代码都可以从项目中找到。
+##### 如果本内容与代码不符，以代码为准。
+##### 如果发现内容不符，请好心的提醒我们，我们将马上修改，thanks。
