@@ -1,6 +1,28 @@
-
 欢迎
 ===
+### 2017-6-13 polyv-android-rtmp-sdk-1.0-demo v1.0.4
+### 新增功能
+* 添加启动页。
+* 4.4及以上添加沉浸式状态栏。
+
+### 更新功能
+* 更换app icon和登录页背景图。
+* 修改应用名称。
+* 默认的推流清晰度改为超清。
+
+### 功能完善&bug修复
+* 聊天室添加验证登录信息是否为空。
+* 修复已保存的登录信息，在更改密码再次登录成功时，还是保存旧的密码的问题。
+
+### 升级jar包
+* polyvRTMP1.0.3.jar -> polyvRTMP1.0.4.jar
+* polyvRTMPChat1.0.3.jar -> polyvRTMPChat1.0.4.jar
+
+### 升级源码包
+* polyvRTMPSources1.0.3.jar -> polyvRTMPSources1.0.4.jar
+
+API文档请看[v1.0.4 API](http://demo.polyv.net/polyv/android/rtmp/sdk/1.0.4/api/index.html)
+***
 ##### 欢迎来到polyv-android-rtmp-sdk-1.0-demo的Wiki。
 ##### 文档内容中的代码都可以从项目中找到。
 ##### 如果本内容与代码不符，以代码为准。
