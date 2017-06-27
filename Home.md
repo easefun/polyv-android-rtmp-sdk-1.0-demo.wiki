@@ -1,5 +1,19 @@
 欢迎
 ===
+### 2017-6-27 polyv-android-rtmp-sdk-1.0-demo v1.0.5
+### 更新功能
+* 修改推流界面的错误提示，从toast提示改为确认弹出框提示，断开连接提示没有修改。
+* 修改推流帧率从原来的15改为20。
+
+### 升级jar包
+* polyvRTMP1.0.4.jar -> polyvRTMP1.0.5.jar
+* polyvRTMPChat1.0.4.jar -> polyvRTMPChat1.0.5.jar
+
+### 升级源码包
+* polyvRTMPSources1.0.4.jar -> polyvRTMPSources1.0.5.jar
+
+API文档请看[v1.0.5 API](http://demo.polyv.net/polyv/android/rtmp/sdk/1.0.5/api/index.html)
+
 ### 2017-6-13 polyv-android-rtmp-sdk-1.0-demo v1.0.4
 ### 新增功能
 * 添加启动页。
