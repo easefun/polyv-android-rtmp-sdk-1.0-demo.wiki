@@ -1,5 +1,18 @@
 欢迎
 ===
+### 2017-9-28 polyv-android-rtmp-sdk-1.0-demo v1.0.7
+### 更新功能
+* 修复华为手机推流ios端观看黑屏的问题。
+
+### 升级jar包
+* polyvRTMP1.0.6.jar -> polyvRTMP1.0.7.jar
+* polyvRTMPChat1.0.6.jar -> polyvRTMPChat1.0.7.jar
+
+### 升级源码包
+* polyvRTMPSources1.0.6.jar -> polyvRTMPSources1.0.7.jar
+
+API文档请看[v1.0.7 API](http://demo.polyv.net/polyv/android/rtmp/sdk/1.0.7/api/index.html)
+
 ### 2017-7-20 polyv-android-rtmp-sdk-1.0-demo v1.0.6
 ### 更新功能
 * 修复推流过程中静音，然后再开启声音，仍然没有声音的问题。
