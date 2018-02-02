@@ -1,5 +1,24 @@
 欢迎
 ===
+### 2018-2-2 polyv-android-rtmp-sdk-1.0-demo v1.0.8
+### 新增功能
+* demo中增加断流提示，见`PolyvMainActivity`的`polyvRTMPView.setOnDisconnectionListener`示例代码。
+
+### 新增接口
+* `PolyvRTMPView`增加多个`capture`多态接口，推流后会更新推流类型。
+* `PolyvRTMPView`增加`setOnCallbackSessionIdListener`接口，设置获取场次Id回调。
+
+### 功能完善&bug修复
+* 修改错误提示，见`PolyvMainActivity`的`polyvRTMPView.setOnErrorListener`示例代码。
+
+### 升级jar包
+* polyvRTMP1.0.7.jar -> polyvRTMP1.0.8.jar
+
+### 升级源码包
+* polyvRTMPSources1.0.7.jar -> polyvRTMPSources1.0.8.jar
+
+API文档请看[v1.0.8 API](http://repo.polyv.net/android/rtmp/sdk/1.0.8/api/index.html)
+
 ### 2017-9-28 polyv-android-rtmp-sdk-1.0-demo v1.0.7
 ### 更新功能
 * 修复华为手机推流ios端观看黑屏的问题。
