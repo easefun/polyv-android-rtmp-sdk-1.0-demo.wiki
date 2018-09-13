@@ -1,5 +1,26 @@
 欢迎
 ===
+### 2018-9-13 polyv-android-rtmp-sdk-1.0-demo v2.0.0
+### 重大更新
+* 统一demo中的资源命名规则，都加上polyv_rtmp前缀。如果是从1.0版本升级到这个版本，所有使用到demo中的资源都需要更新。
+
+### 新增接口
+* `PolyvRTMPView`增加多个`beginLive`多态接口，用于替代以前的`capture`接口，`capture`接口可以继续使用，但不建议使用。
+
+### 功能完善&bug修复
+* 优化开始推流的逻辑。
+* 取消手动设置appId和appSecret，改为由登陆接口自动获取。见`PolyvApplication`注释，和`PolyvRTMPView.capture`方法注释。
+* 优化混淆配置。
+
+### 升级jar包
+* polyvRTMP1.0.8.jar -> polyvRTMP2.0.0.jar
+
+### 升级源码包
+* polyvRTMPSources1.0.8.jar -> polyvRTMPSources2.0.0.jar
+
+API文档请看[v2.0.0 API](http://repo.polyv.net/android/rtmp/sdk/2.0.0/api/index.html)
+
+---
 ### 2018-2-2 polyv-android-rtmp-sdk-1.0-demo v1.0.8
 ### 新增功能
 * demo中增加断流提示，见`PolyvMainActivity`的`polyvRTMPView.setOnDisconnectionListener`示例代码。
