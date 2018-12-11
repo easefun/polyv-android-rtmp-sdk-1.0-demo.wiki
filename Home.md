@@ -1,6 +1,6 @@
 欢迎
 ===
-### 2018-9-13 polyv-android-rtmp-sdk-1.0-demo v2.0.0
+### 2018-12-11 polyv-android-rtmp-sdk-1.0-demo v2.0.0
 ### 重大更新
 * 统一demo中的资源命名规则，都加上polyv_rtmp前缀。如果是从1.0版本升级到这个版本，所有使用到demo中的资源都需要更新。
 
