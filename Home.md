@@ -18,6 +18,9 @@
 ### 升级源码包
 * polyvRTMPSources1.0.8.jar -> polyvRTMPSources2.0.0.jar
 
+__升级Gradle version 4.10.2__<br/>
+__升级Gradle Plugin verion 3.0.1__
+
 API文档请看[v2.0.0 API](http://repo.polyv.net/android/rtmp/sdk/2.0.0/api/index.html)
 
 ---
