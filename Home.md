@@ -1,5 +1,27 @@
 欢迎
 ===
+### 2019-05-07 polyv-android-rtmp-sdk-1.0-demo v2.1.0
+
+### 功能完善&bug修复
+* 修复部分推流异常和无法录制声音的问题
+* 兼容push-d1的域名推流
+* 优化推流demo的ui交互
+* 添加对聊天信息的转义处理
+* 聊天信息添加支持多行显示
+* 调整分享功能的文本信息
+* 添加双指缩放可调整焦距
+* 调整清晰度对应的推流码率
+* 兼容全面屏手机的全屏适配
+
+### 升级jar包
+* polyvRTMP2.0.0.jar -> polyvRTMP2.1.0.jar
+* polyvRTMPChat1.0.7.jar -> polyvRTMPChat1.0.8.jar
+
+### 升级源码包
+* polyvRTMPSources2.0.0.jar -> polyvRTMPSources2.1.0.jar
+
+API文档请看[v2.1.0 API](http://repo.polyv.net/android/rtmp/sdk/2.1.0/api/index.html)
+
 ### 2018-12-14 polyv-android-rtmp-sdk-1.0-demo v2.0.0
 ### 重大更新
 * 统一demo中的资源命名规则，都加上polyv_rtmp前缀。如果是从1.0版本升级到这个版本，所有使用到demo中的资源都需要更新。
