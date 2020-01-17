@@ -1,5 +1,21 @@
 欢迎
 ===
+### 2020-01-17 polyv-android-rtmp-sdk-1.0-demo v2.2.0
+
+### 功能完善&bug修复
+* 聊天室表情信息使用表情图片显示
+* 主界面去除在线用户的头像显示
+* 前置摄像头推流画面镜像方向调整
+* 部分手机无法切换到前置摄像头的问题修复
+
+### 升级jar包
+* polyvRTMP2.1.0.jar -> polyvRTMP2.2.0.jar
+
+### 升级源码包
+* polyvRTMPSources2.1.0.jar -> polyvRTMPSources2.2.0.jar
+
+API文档请看[v2.2.0 API](http://repo.polyv.net/android/rtmp/sdk/2.2.0/api/index.html)
+
 ### 2019-05-07 polyv-android-rtmp-sdk-1.0-demo v2.1.0
 
 ### 功能完善&bug修复
