@@ -1,5 +1,22 @@
 欢迎
 ===
+### 2020-09-04 polyv-android-rtmp-sdk-1.0-demo v2.3.0
+
+### 功能完善&bug修复
+* 美颜开关放在设置页
+* 推流分辨率参数同步到后端
+* 聊天室兼容分房间
+* 聊天室完善登录鉴权
+
+### 升级jar包
+* polyvRTMP2.2.0.jar -> polyvRTMP2.3.0.jar
+* polyvRTMPChat1.0.8.jar -> polyvRTMPChat1.0.9.jar
+
+### 升级源码包
+* polyvRTMPSources2.2.0.jar -> polyvRTMPSources2.3.0.jar
+
+API文档请看[v2.3.0 API](http://repo.polyv.net/android/rtmp/sdk/2.3.0/api/index.html)
+
 ### 2020-01-17 polyv-android-rtmp-sdk-1.0-demo v2.2.0
 
 ### 功能完善&bug修复
