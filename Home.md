@@ -1,5 +1,18 @@
 欢迎
 ===
+### 2021-03-24 polyv-android-rtmp-sdk-1.0-demo v2.4.0
+
+## 功能完善&bug修复
+- 支持镜像切换功能（Demo、SDK）
+- 修复部分崩溃问题（SDK）
+## 升级jar包
+- polyvRTMP2.3.0.jar -> polyvRTMP2.4.0.jar
+- polyvRTMPChat1.0.9.jar -> polyvRTMPChat1.1.0.jar
+## 升级源码包
+- polyvRTMPSources2.3.0.jar -> polyvRTMPSources2.4.0.jar
+  
+API文档请看[v2.4.0 API](http://repo.polyv.net/android/rtmp/sdk/2.4.0/api/index.html)
+
 ### 2020-09-04 polyv-android-rtmp-sdk-1.0-demo v2.3.0
 
 ### 功能完善&bug修复
